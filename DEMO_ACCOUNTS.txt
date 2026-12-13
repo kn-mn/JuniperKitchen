@@ -1,0 +1,16 @@
+Juniper Kitchen | Accounts for the local classroom demonstration
+
+Customer     Maya Chen      customer@juniper.test
+Staff        Sam Patel      staff@juniper.test
+Driver       Alex Rivera    driver@juniper.test
+Driver       Jordan Lee     driver2@juniper.test
+
+Local sample password for these four accounts: Juniper!42
+
+The images in the manual use a new customer account named Avery Brooks.
+Use Create a customer account to register your own fictional example.
+Open separate browser profiles for each role or sign out between steps.
+Run from this folder: python3 app.py (macOS/Linux) or py -3 app.py (Windows).
+Then open http://127.0.0.1:8765/ on the same computer.
+Press Ctrl+C in the terminal to stop the local application.
+Use only sample data. Accounts and orders are saved to orders.sqlite3.
