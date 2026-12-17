@@ -2,9 +2,9 @@ Juniper Kitchen – CPAN 359 Sprint 3 Working Application
 ========================================================
 
 PROJECT
-  Delivery or Order Logistics System\
-  CPAN 359 – Software Development Methodologies\
-  Group2: Clarance Leung, Phuoc Huy Truong, Milana Rzazade, Alaa Attia\
+  Delivery or Order Logistics System
+  CPAN 359 – Software Development Methodologies
+  Group2: Clarance Leung, Phuoc Huy Truong, Milana Rzazade, Alaa Attia
 
 FILES
   app.py        Python server (single-file backend + SQLite database)
