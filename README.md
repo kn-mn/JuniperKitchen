@@ -2,7 +2,7 @@
 
 **Delivery & Order Logistics System**\
 Course: CPAN 359 – Software Development Methodologies\
-Group 2: Clarance Leung, Phuoc Huy Truong, Milana Rzazade, Alaa Attia\
+Group 2: Clarance Leung, Phuoc Huy Truong, Milana Rzazade, Alaa Attia
 
 ---
 
