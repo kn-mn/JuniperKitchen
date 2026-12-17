@@ -1,8 +1,8 @@
 # Juniper Kitchen – CPAN 359 Sprint 3
 
-**Delivery & Order Logistics System**
-Course: CPAN 359 – Software Development Methodologies
-Group 2: Clarance Leung, Phuoc Huy Truong, Milana Rzazade, Alaa Attia
+**Delivery & Order Logistics System**\
+Course: CPAN 359 – Software Development Methodologies\
+Group 2: Clarance Leung, Phuoc Huy Truong, Milana Rzazade, Alaa Attia\
 
 ---
 
