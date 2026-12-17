@@ -8,7 +8,7 @@ Group 2: Phuoc Huy Truong, Milana Rzazade, Clarance Leung, Alaa Attia
 
 ## Overview
 
-Juniper Kitchen is a full-stack food ordering and delivery web application built in a single Python file with a SQLite backend. Customers browse a menu, manage a cart, and track orders in real time. Staff accept and prepare orders, assign drivers, and drivers mark deliveries complete — all without any external dependencies.
+Juniper Kitchen is a full-stack food ordering and delivery web application built in a single Python file with a SQLite backend. Customers browse a menu, manage a cart, and track orders in by refreshing the page. Staff accept and prepare orders, assign drivers, and drivers mark deliveries complete — all without any external dependencies.
 
 ---
 
